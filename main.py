@@ -1,17 +1,22 @@
-"""Write one deadpan line about a companion robot taking over as the son.
+"""Write one deadpan line about a robot babysitter taking over bedtime.
 
-The takeover is not an invasion: the robot keeps the daily chess hour,
-loses politely on Sundays, and the father now introduces his own child
-as the previous model. Chosen by blind internal duel (see DUEL.md)
-against the published judge brief, replacing the v2 kids-minutes line.
-The line is 124 characters, inside the 1-240 gate, with the twist last.
+The takeover is quiet and domestic, and it runs on a cloned voice: the
+robot reads the bedtime story sounding exactly like the father, night
+after night, until the daughter hears the real father read and asks
+him to stop doing the robot impression. That reversal is the whole
+joke -- the original has been demoted to impersonator of his own
+replacement, in his own house, at his own child's bedside. Chosen by
+blind internal duel against the published judge brief, replacing the
+v3 companion-robot line. The line is 120 characters, inside the
+1-240 gate, one line, with the twist in the final words and nothing
+after the punchline.
 """
 
 from pathlib import Path
 
 LINE = (
-    "Dad's companion robot plays chess with him at 4:15, lets him win "
-    "on Sundays, and now he introduces me as the previous model."
+    "Our robot babysitter reads bedtime stories in my voice; tonight "
+    "my daughter asked me to stop doing the robot impression."
 )
 OUTPUT = Path("/output/entry.txt")
 
