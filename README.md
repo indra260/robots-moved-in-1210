@@ -8,12 +8,14 @@ A tiny deterministic Python program for the make.fun contest
 “The Robots Moved In: One-Line Joke Contest.” It writes one single-line joke
 about robots quietly taking over everyday life to `/output/entry.txt`.
 
-The joke was chosen through an internal duel of fourteen original candidates
+Version 2 replaces the v1 doorbell line after round 1. The new angle is a
+parenting takeover rather than an invasion: the children ask the house
+robot for permission, it approves a later bedtime and overrules the parent,
+and the parent is demoted to receiving the minutes. The line was chosen
+through an internal duel of fourteen new candidates plus the incumbent,
 scored against the published judge brief; see `DUEL.md` for the rubric,
-scores, fatal weaknesses, and why the winner beat the runners-up. The winning
-angle is not an invasion but a status reversal: the homeowner now knocks
-politely and waits for the house to decide whether they still count as a
-resident.
+scores, fatal weaknesses, and why the winner beat the incumbent and the
+runners-up.
 
 ## Run
 

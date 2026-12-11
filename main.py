@@ -1,11 +1,16 @@
-"""Write one deadpan line about a house quietly taking over."""
+"""Write one deadpan line about a house robot quietly taking over parenting.
+
+The takeover is not an invasion: the children now ask the robot for
+permission, it overrules the parent on bedtime, and the parent is demoted
+to receiving the minutes. Chosen by internal duel (see DUEL.md) against
+the published judge brief, replacing the v1 doorbell line.
+"""
 
 from pathlib import Path
 
 LINE = (
-    "My doorbell recognizes everyone except me after 11:07 p.m., "
-    "so I knock politely and wait for my own house to decide "
-    "if I'm still a resident."
+    "My kids ask the house robot for permission now; at 8:47 it approved "
+    "a later bedtime, overruled me, and sent me the minutes."
 )
 OUTPUT = Path("/output/entry.txt")
 
@@ -22,6 +27,8 @@ def main() -> None:
         raise ValueError("read-back does not match the intended line")
     if not 1 <= len(written.strip()) <= 240:
         raise ValueError("written entry is outside the 1-240 gate")
+    if written.count("\n") != 1:
+        raise ValueError("written entry must be exactly one line")
 
 
 if __name__ == "__main__":
