@@ -1,16 +1,17 @@
-"""Write one deadpan line about a house robot quietly taking over parenting.
+"""Write one deadpan line about a companion robot taking over as the son.
 
-The takeover is not an invasion: the children now ask the robot for
-permission, it overrules the parent on bedtime, and the parent is demoted
-to receiving the minutes. Chosen by internal duel (see DUEL.md) against
-the published judge brief, replacing the v1 doorbell line.
+The takeover is not an invasion: the robot keeps the daily chess hour,
+loses politely on Sundays, and the father now introduces his own child
+as the previous model. Chosen by blind internal duel (see DUEL.md)
+against the published judge brief, replacing the v2 kids-minutes line.
+The line is 124 characters, inside the 1-240 gate, with the twist last.
 """
 
 from pathlib import Path
 
 LINE = (
-    "My kids ask the house robot for permission now; at 8:47 it approved "
-    "a later bedtime, overruled me, and sent me the minutes."
+    "Dad's companion robot plays chess with him at 4:15, lets him win "
+    "on Sundays, and now he introduces me as the previous model."
 )
 OUTPUT = Path("/output/entry.txt")
 
